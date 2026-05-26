@@ -1,0 +1,204 @@
+.reviews-page {
+  min-height: calc(100vh - 70px);
+}
+
+.reviews-hero {
+  background: linear-gradient(135deg, rgba(212, 175, 55, 0.1), rgba(107, 68, 35, 0.1));
+  border-bottom: 2px solid var(--gold);
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.reviews-hero-content h1 {
+  font-size: 2.8rem;
+  color: var(--gold);
+  margin-bottom: 1rem;
+  letter-spacing: 2px;
+}
+
+.reviews-hero-content p {
+  font-size: 1.2rem;
+  color: var(--text-secondary);
+}
+
+/* Rating Summary */
+.rating-summary {
+  background: linear-gradient(135deg, rgba(212, 175, 55, 0.05), rgba(107, 68, 35, 0.05));
+  padding: 2rem;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.rating-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.rating-display {
+  text-align: center;
+  padding: 1rem;
+}
+
+.rating-stars {
+  font-size: 2rem;
+  letter-spacing: 0.3rem;
+  margin-bottom: 0.5rem;
+}
+
+.rating-value {
+  font-size: 2.5rem;
+  color: var(--gold);
+  font-weight: 700;
+  margin: 0;
+}
+
+.rating-count {
+  color: var(--text-secondary);
+  font-size: 1rem;
+  margin: 0.5rem 0 0 0;
+}
+
+/* Reviews Content */
+.reviews-content {
+  padding: 3rem 2rem;
+}
+
+.reviews-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.review-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.review-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.review-header h3 {
+  color: var(--gold);
+  font-size: 1.2rem;
+  margin: 0;
+  letter-spacing: 0.5px;
+}
+
+.review-date {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  margin: 0.3rem 0 0 0;
+}
+
+.review-stars {
+  font-size: 1rem;
+  letter-spacing: 0.2rem;
+  white-space: nowrap;
+}
+
+.review-text {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.7;
+  margin: 0;
+  font-style: italic;
+}
+
+/* Load More Button */
+.load-more-container {
+  text-align: center;
+  padding: 1rem 0;
+}
+
+.load-more-container button {
+  margin: 0 auto;
+}
+
+/* CTA Section */
+.reviews-cta {
+  background: linear-gradient(135deg, var(--dark-brown), var(--tertiary-black));
+  border: 2px solid var(--gold);
+  border-radius: 8px;
+  text-align: center;
+  margin: 2rem;
+}
+
+.reviews-cta-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.reviews-cta-content h2 {
+  font-size: 2.2rem;
+  color: var(--gold);
+  margin: 0;
+  letter-spacing: 1px;
+}
+
+.reviews-cta-content p {
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+  margin: 0;
+  max-width: 400px;
+}
+
+.reviews-cta-content button {
+  min-width: 200px;
+}
+
+/* Mobile Styles */
+@media (max-width: 768px) {
+  .reviews-hero {
+    padding: 2rem 1rem;
+  }
+
+  .reviews-hero-content h1 {
+    font-size: 2rem;
+  }
+
+  .reviews-content {
+    padding: 2rem 1rem;
+  }
+
+  .reviews-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .review-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .rating-display {
+    padding: 0.5rem;
+  }
+
+  .rating-stars {
+    font-size: 1.5rem;
+  }
+
+  .rating-value {
+    font-size: 2rem;
+  }
+
+  .reviews-cta {
+    margin: 1rem;
+  }
+
+  .reviews-cta-content h2 {
+    font-size: 1.8rem;
+  }
+}

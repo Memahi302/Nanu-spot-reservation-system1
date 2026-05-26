@@ -1,0 +1,28 @@
+.card {
+  background: var(--secondary-black);
+  border: 1px solid var(--border-light);
+  border-radius: 8px;
+  padding: 1.5rem;
+  transition: var(--transition);
+}
+
+.card-hover {
+  cursor: pointer;
+}
+
+.card-hover:hover {
+  border-color: var(--gold);
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(212, 175, 55, 0.2);
+}
+
+/* Mobile Styles */
+@media (max-width: 768px) {
+  .card {
+    padding: 1rem;
+  }
+
+  .card-hover:hover {
+    transform: translateY(-3px);
+  }
+}
